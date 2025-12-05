@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Random Redirect</title>
+  <script>
+    // Rastgele 0 veya 1 üretir
+    var r = Math.random();
+
+    // Form A ve Form B linklerini buraya koy
+    var formA = "https://docs.google.com/forms/d/e/1FAIpQLScTRyYJFLT5q8bKeD_sHUmOv-igVamOL-gSH8AW4hGrv8z8sw/viewform?usp=sharing";
+    var formB = "https://docs.google.com/forms/d/e/1FAIpQLScnyzKvFH-f9u2055NIjwl8mcUcTSSbnQ33KJMwH9DyOsjd-g/viewform?usp=sharing";
+
+    // %50 şansla A veya B
+    if (r < 0.5) {
+      window.location.href = formA;
+    } else {
+      window.location.href = formB;
+    }
+  </script>
+</head>
+<body>
+  Yönlendiriliyorsunuz...
+</body>
+</html>
